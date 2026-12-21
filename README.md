@@ -1,6 +1,5 @@
-# Cinema Ticket Booking System (Final Project #19)
+# Cinema Ticket Booking System
 
-Deadline: **January 14, 2027 (14/01/2027)**
 Tech Stack: **Oracle Database**, **ASP.NET Core Web API (C#)**, **Angular (TypeScript, HTML, CSS)**
 
 ## Repository Layout
@@ -8,3 +7,8 @@ Tech Stack: **Oracle Database**, **ASP.NET Core Web API (C#)**, **Angular (TypeS
 - `backend/` — ASP.NET Core Web API solution/project
 - `frontend/` — Angular frontend application
 - `docs/` — API contracts, screenshots, meeting notes, and presentation materials
+
+## Quick Start
+1. **Database**: Run `database/01_schema.sql` then `database/02_seed.sql` in Oracle.
+2. **Backend**: `cd backend/CinemaBooking.Api && dotnet restore && dotnet run`
+3. **Frontend**: See `frontend/README.md` to scaffold/run the Angular app.
