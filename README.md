@@ -1,7 +1,5 @@
 # Cinema Ticket Booking System
 
-Deployed in `FREEPDB1` under the `BOOKINGSYSTEM` schema.
-
 ## Database Objects
 - **Tables (7):** `USERS`, `MOVIE`, `CINEMA_HALLS`, `SEAT`, `SHOWTIME`, `BOOKING`, `BOOKING_SEAT`
 - **View (1):** `V_BOOKING_INFO`
