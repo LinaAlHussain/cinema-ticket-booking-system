@@ -1,4 +1,4 @@
-# Cinema Ticket Booking System (Oracle 26ai)
+# Cinema Ticket Booking System
 
 Deployed in `FREEPDB1` under the `BOOKINGSYSTEM` schema.
 
