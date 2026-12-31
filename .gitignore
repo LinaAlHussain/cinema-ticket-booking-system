@@ -5,3 +5,9 @@ Thumbs.db
 *wallet*
 tnsnames.ora
 sqlnet.ora
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.zip

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CinemaTicketBookingSystem.API/CinemaTicketBookingSystem.API.csproj" />
+  <Project Path="CinemaTicketBookingSystem.Core/CinemaTicketBookingSystem.Core.csproj" />
+  <Project Path="CinemaTicketBookingSystem.Infra/CinemaTicketBookingSystem.Infra.csproj" />
+</Solution>
