@@ -7,6 +7,6 @@
 - **Packages (6):** `USER_PKG`, `MOVIE_PKG`, `HALL_PKG`, `SHOWTIME_PKG`, `BOOKING_PKG`, `DASHBOARD_PKG`
 
 ## Deployment Order
-1. Connect to `localhost:1521/FREEPDB1` as `BOOKINGSYSTEM`.
+1. Connect to `localhost:1521/XEPDB1` as `BOOKINGSYSTEM`.
 2. Run `sql/01_schema_and_packages.sql`.
 3. Run `sql/02_seed_and_smoke_test.sql` and verify `DASHBOARD_PKG.GET_SUMMARY`.
