@@ -12,7 +12,7 @@ namespace CinemaTicketBookingSystem.Core.Repository
         public void UpdateMovie(Movie movie);
         public void DeleteMovie(decimal id);
         public Movie? GetMovieById(decimal id);
-        public List<Movie> SearchMovies(Movie movie);
+        public List<Movie> SearchMovies(MovieSearchModel movie);
         public List<Movie> GetFeatured();
         public List<string> GetGenres();
     }

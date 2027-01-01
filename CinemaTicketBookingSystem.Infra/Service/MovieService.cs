@@ -32,7 +32,7 @@ namespace CinemaTicketBookingSystem.Infra.Service
             return movieRepository.GetMovieById(id);
         }
 
-        public List<Movie> SearchMovies(Movie movie)
+        public List<Movie> SearchMovies(MovieSearchModel movie)
         {
             return movieRepository.SearchMovies(movie);
         }

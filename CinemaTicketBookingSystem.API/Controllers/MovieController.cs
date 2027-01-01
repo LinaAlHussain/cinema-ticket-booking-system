@@ -2,6 +2,7 @@
 using CinemaTicketBookingSystem.Core.Service;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 namespace CinemaTicketBookingSystem.API.Controllers
 {
@@ -16,17 +17,21 @@ namespace CinemaTicketBookingSystem.API.Controllers
             _movieService = movieService;
         }
         [HttpPost]
+        [Authorize(Roles = "ADMIN")]
         public void AddMovie(Movie movie)
         {
             _movieService.AddMovie(movie);
         }
         [HttpPut]
+        [Authorize(Roles = "ADMIN")]
         public void UpdateMovie(Movie movie)
         {
             _movieService.UpdateMovie(movie);
         }
         [HttpDelete]
         [Route("{id}")]
+        [Authorize(Roles = "ADMIN")]
+
         public void DeleteMovie(decimal id)
         {
             _movieService.DeleteMovie(id);
@@ -40,7 +45,7 @@ namespace CinemaTicketBookingSystem.API.Controllers
         }
         [HttpGet]
         [Route("Search")]
-        public List<Movie> SearchMovies([FromQuery] Movie movie)
+        public List<Movie> SearchMovies([FromQuery] MovieSearchModel movie)
         {
             return _movieService.SearchMovies(movie);
         }

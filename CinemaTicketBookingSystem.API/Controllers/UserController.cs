@@ -2,6 +2,7 @@
 using CinemaTicketBookingSystem.Core.Repository;
 using CinemaTicketBookingSystem.Core.Service;
 using CinemaTicketBookingSystem.Infra.Repository;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -22,12 +23,14 @@ namespace CinemaTicketBookingSystem.API.Controllers
             userService.RegisterUser(user);
         }
         [HttpGet]
+        [Authorize]
         [Route("GetByEmail/{email}")]
         public UserResponseModel? GetByEmail(string email)
         {
             return userService.GetByEmail(email);
         }
         [HttpGet]
+        [Authorize(Roles = "ADMIN")]
         [Route("GetCustomers")]
         public List<UserResponseModel> GetCustomers()
         {

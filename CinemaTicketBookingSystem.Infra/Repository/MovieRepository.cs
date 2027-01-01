@@ -65,7 +65,7 @@ namespace CinemaTicketBookingSystem.Infra.Repository
             IEnumerable<Movie> result = dbContext.Connection.Query<Movie>("MOVIE_PKG.GET_MOVIE_BY_ID", p, commandType: CommandType.StoredProcedure);
             return result.FirstOrDefault();
         }
-        public List<Movie> SearchMovies(Movie movie)
+        public List<Movie> SearchMovies(MovieSearchModel movie)
         {
             var p = new DynamicParameters();
             p.Add("P_TITLE", movie.Title, dbType: DbType.String, direction: ParameterDirection.Input);
