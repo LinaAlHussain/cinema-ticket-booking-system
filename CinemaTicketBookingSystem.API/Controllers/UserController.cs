@@ -1,8 +1,4 @@
-﻿using CinemaTicketBookingSystem.Core.Models;
-using CinemaTicketBookingSystem.Core.Repository;
-using CinemaTicketBookingSystem.Core.Service;
-using CinemaTicketBookingSystem.Infra.Repository;
-using Microsoft.AspNetCore.Authorization;
+﻿using CinemaTicketBookingSystem.Core.Service;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
@@ -12,30 +8,41 @@ namespace CinemaTicketBookingSystem.API.Controllers
     [ApiController]
     public class UserController : ControllerBase
     {
-        private readonly IUserService userService;
-        public UserController(IUserService _userService)
+        private readonly IUserService _userService;
+
+        public UserController(IUserService userService)
         {
-            userService = _userService;
-        }
-        [HttpPost]
-        public void RegisterUser(RegisterUserModel user)
-        {
-            userService.RegisterUser(user);
-        }
-        [HttpGet]
-        [Authorize]
-        [Route("GetByEmail/{email}")]
-        public UserResponseModel? GetByEmail(string email)
-        {
-            return userService.GetByEmail(email);
-        }
-        [HttpGet]
-        [Authorize(Roles = "ADMIN")]
-        [Route("GetCustomers")]
-        public List<UserResponseModel> GetCustomers()
-        {
-            return userService.GetCustomers();
+            _userService = userService;
         }
 
+        [HttpPost("register")]
+        public IActionResult Register([FromBody] RegisterUserRequest request)
+        {
+            _userService.RegisterUser(request.FullName, request.Email, request.PasswordHash, request.Phone);
+            return Ok(new { message = "User registered successfully" });
+        }
+
+        [HttpGet("by-email")]
+        public IActionResult GetByEmail([FromQuery] string email)
+        {
+            var user = _userService.GetByEmail(email);
+            if (user is null) return NotFound();
+            return Ok(user);
+        }
+
+        [HttpGet("customers")]
+        public IActionResult GetCustomers()
+        {
+            return Ok(_userService.GetCustomers());
+        }
     }
+
+    public class RegisterUserRequest
+    {
+        public string FullName { get; set; } = string.Empty;
+        public string Email { get; set; } = string.Empty;
+        public string PasswordHash { get; set; } = string.Empty;
+        public string Phone { get; set; } = string.Empty;
+    }
+}
 }

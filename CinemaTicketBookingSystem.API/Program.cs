@@ -48,18 +48,31 @@ builder.Services.AddAuthentication(options =>
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
-// Dependency Injection
+//Connection
 builder.Services.AddScoped<IDbContext, DbContext>();
+
+
+//Repositories
+builder.Services.AddScoped<IBookingRepository, BookingRepository>();
+builder.Services.AddScoped<IBookingSeatRepository, BookingSeatRepository>();
+builder.Services.AddScoped<ICinemaHallRepository, CinemaHallRepository>();
 builder.Services.AddScoped<IMovieRepository, MovieRepository>();
-builder.Services.AddScoped<IMovieService, MovieService>();
-
+builder.Services.AddScoped<ISeatRepository, SeatRepository>();
+builder.Services.AddScoped<IShowTimeRepository, ShowTimeRepository>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
-builder.Services.AddScoped<IUserService, UserService> ();
+builder.Services.AddScoped<IVBookingInfoRepository, VBookingInfoRepository>();
 
 
-builder.Services.AddScoped< IHallRepository, HallRepository>();
-builder.Services.AddScoped<IHallService, HallService>();
-builder.Services.AddScoped<ILoginService, LoginService>();
+//Services
+builder.Services.AddScoped<IBookingService, BookingService>();
+builder.Services.AddScoped<IBookingSeatService, BookingSeatService>();
+builder.Services.AddScoped<ICinemaHallService, CinemaHallService>();
+builder.Services.AddScoped<IMovieService, MovieService>();
+builder.Services.AddScoped<ISeatService, SeatService>();
+builder.Services.AddScoped<IShowTimeService, ShowTimeService>();
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<IVBookingInfoService, VBookingInfoService>();
+
 
 Dapper.DefaultTypeMap.MatchNamesWithUnderscores = true;
 var app = builder.Build();

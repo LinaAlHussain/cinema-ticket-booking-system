@@ -5,41 +5,57 @@ using Dapper;
 using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Linq;
 using System.Text;
+using System.Threading.Tasks;
 
 namespace CinemaTicketBookingSystem.Infra.Repository
 {
     public class UserRepository: IUserRepository
     {
         private readonly IDbContext _dbContext;
-        public UserRepository(IDbContext dbContext)
+
+
+        public UserRepository(IDbContext connection)
         {
-            _dbContext=dbContext;
+            _dbContext = connection;
         }
 
-        public void RegisterUser(User user)
-        {
-            var p = new DynamicParameters();
-            p.Add("P_NAME",user.Fullname,dbType:DbType.String,direction:ParameterDirection.Input);
-            p.Add("P_EMAIL", user.Email, dbType: DbType.String, direction: ParameterDirection.Input);
-            p.Add("P_HASH", user.PasswordHash, dbType: DbType.String, direction: ParameterDirection.Input);
-            p.Add("P_PHONE", user.Phone, dbType: DbType.String, direction: ParameterDirection.Input);
-            _dbContext.Connection.Execute("USER_PKG.REGISTER_USER", p,commandType: CommandType.StoredProcedure);
 
+
+
+        public void RegisterUser(string fullName, string email, string passwordHash, string phone)
+        {
+            var parameters = new DynamicParameters();
+            parameters.Add("P_NAME", fullName, DbType.String, ParameterDirection.Input);
+            parameters.Add("P_EMAIL", email, DbType.String, ParameterDirection.Input);
+            parameters.Add("P_HASH", passwordHash, DbType.String, ParameterDirection.Input);
+            parameters.Add("P_PHONE", phone, DbType.String, ParameterDirection.Input);
+
+            _dbContext.Connection.Execute(
+                "USER_PKG.REGISTER_USER",
+                parameters,
+                commandType: CommandType.StoredProcedure);
         }
+
         public User? GetByEmail(string email)
         {
-            var p = new DynamicParameters();
-            p.Add("P_EMAIL", email, dbType: DbType.String, direction: ParameterDirection.Input);
-            IEnumerable<User> result = _dbContext.Connection.Query<User>("USER_PKG.GET_BY_EMAIL", p, commandType: CommandType.StoredProcedure);
+            var parameters = new DynamicParameters();
+            parameters.Add("P_EMAIL", email, DbType.String, ParameterDirection.Input);
 
-            return result.FirstOrDefault();
+            return _dbContext.Connection.QueryFirstOrDefault<User>(
+                "USER_PKG.GET_BY_EMAIL",
+                parameters,
+                commandType: CommandType.StoredProcedure);
         }
-        public List<User> GetCustomers()
+
+        public IEnumerable<User> GetCustomers()
         {
-            IEnumerable<User> result = _dbContext.Connection.Query<User>("USER_PKG.GET_CUSTOMERS",  commandType: CommandType.StoredProcedure);
-
-           return result.ToList();
+            return _dbContext.Connection.Query<User>(
+                "USER_PKG.GET_CUSTOMERS",
+                commandType: CommandType.StoredProcedure);
         }
+
+
     }
 }

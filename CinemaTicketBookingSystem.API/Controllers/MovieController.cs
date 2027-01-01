@@ -1,8 +1,6 @@
-﻿using CinemaTicketBookingSystem.Core.Models;
-using CinemaTicketBookingSystem.Core.Service;
+﻿using CinemaTicketBookingSystem.Core.Service;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Authorization;
 
 namespace CinemaTicketBookingSystem.API.Controllers
 {
@@ -10,57 +8,66 @@ namespace CinemaTicketBookingSystem.API.Controllers
     [ApiController]
     public class MovieController : ControllerBase
     {
+        private readonly IMovieService _service;
 
-        private readonly IMovieService _movieService;
-        public MovieController(IMovieService movieService)
+        public MovieController(IMovieService service)
         {
-            _movieService = movieService;
+            _service = service;
         }
+
+        [HttpGet("search")]
+        public IActionResult Search([FromQuery] string? title, [FromQuery] string? genre, [FromQuery] string? status)
+            => Ok(_service.SearchMovies(title, genre, status));
+
+        [HttpGet("{id:int}")]
+        public IActionResult GetById(int id)
+        {
+            var movie = _service.GetMovieById(id);
+            return movie is null ? NotFound() : Ok(movie);
+        }
+
+        [HttpGet("featured")]
+        public IActionResult GetFeatured() => Ok(_service.GetFeatured());
+
+        [HttpGet("genres")]
+        public IActionResult GetGenres() => Ok(_service.GetGenres());
+
         [HttpPost]
-        [Authorize(Roles = "ADMIN")]
-        public void AddMovie(Movie movie)
+        public IActionResult Add([FromBody] MovieRequest request)
         {
-            _movieService.AddMovie(movie);
-        }
-        [HttpPut]
-        [Authorize(Roles = "ADMIN")]
-        public void UpdateMovie(Movie movie)
-        {
-            _movieService.UpdateMovie(movie);
-        }
-        [HttpDelete]
-        [Route("{id}")]
-        [Authorize(Roles = "ADMIN")]
-
-        public void DeleteMovie(decimal id)
-        {
-            _movieService.DeleteMovie(id);
-        }
-        [HttpGet]
-        [Route("GetMovieById/{id}")]
-
-        public Movie? GetMovieById(decimal id) 
-        { 
-           return _movieService.GetMovieById(id);
-        }
-        [HttpGet]
-        [Route("Search")]
-        public List<Movie> SearchMovies([FromQuery] MovieSearchModel movie)
-        {
-            return _movieService.SearchMovies(movie);
-        }
-        [HttpGet]
-        [Route("GetFeatured")]
-        public List<Movie> GetFeatured()
-        {
-            return _movieService.GetFeatured();
-        }
-        [HttpGet]
-        [Route("GetGenres")]
-        public List<string> GetGenres()
-        {
-            return _movieService.GetGenres();
+            _service.AddMovie(
+                request.Title, request.Genre, request.Description, request.DurationMinutes,
+                request.ReleaseDate, request.AgeRating, request.Poster, request.Status, request.IsFeatured);
+            return Ok(new { message = "Movie added" });
         }
 
+        [HttpPut("{id:int}")]
+        public IActionResult Update(int id, [FromBody] MovieRequest request)
+        {
+            _service.UpdateMovie(
+                id, request.Title, request.Genre, request.Description, request.DurationMinutes,
+                request.ReleaseDate, request.AgeRating, request.Poster, request.Status, request.IsFeatured);
+            return Ok(new { message = "Movie updated" });
+        }
+
+        [HttpDelete("{id:int}")]
+        public IActionResult Delete(int id)
+        {
+            _service.DeleteMovie(id);
+            return Ok(new { message = "Movie deleted" });
+        }
+    }
+
+    public class MovieRequest
+    {
+        public string Title { get; set; } = string.Empty;
+        public string Genre { get; set; } = string.Empty;
+        public string Description { get; set; } = string.Empty;
+        public int DurationMinutes { get; set; }
+        public DateTime ReleaseDate { get; set; }
+        public string AgeRating { get; set; } = string.Empty;
+        public string Poster { get; set; } = string.Empty;
+        public string Status { get; set; } = string.Empty;
+        public int IsFeatured { get; set; }
     }
 }

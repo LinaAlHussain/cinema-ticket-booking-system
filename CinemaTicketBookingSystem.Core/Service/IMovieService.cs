@@ -1,20 +1,22 @@
 ﻿using CinemaTicketBookingSystem.Core.Models;
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Text;
+using System.Threading.Tasks;
 
 namespace CinemaTicketBookingSystem.Core.Service
 {
     public interface IMovieService
     {
-        public void AddMovie(Movie movie);
-        public void UpdateMovie(Movie movie);
-        public void DeleteMovie(decimal id);
-        public Movie? GetMovieById(decimal id);
-        public List<Movie> SearchMovies(MovieSearchModel movie);
-        public List<Movie> GetFeatured();
-        public List<string> GetGenres();
-
-
+        void AddMovie(string title, string genre, string description, int durationMinutes,
+            DateTime releaseDate, string ageRating, string poster, string status, int isFeatured);
+        void UpdateMovie(int id, string title, string genre, string description, int durationMinutes,
+            DateTime releaseDate, string ageRating, string poster, string status, int isFeatured);
+        void DeleteMovie(int id);
+        Movie? GetMovieById(int id);
+        IEnumerable<Movie> SearchMovies(string? title, string? genre, string? status);
+        IEnumerable<Movie> GetFeatured();
+        IEnumerable<string> GetGenres();
     }
 }
