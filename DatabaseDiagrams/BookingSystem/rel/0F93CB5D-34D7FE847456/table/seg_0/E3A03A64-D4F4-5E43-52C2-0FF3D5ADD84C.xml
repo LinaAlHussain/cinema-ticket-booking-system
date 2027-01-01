@@ -1,0 +1,154 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E3A03A64-D4F4-5E43-52C2-0FF3D5ADD84C" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="CINEMA_HALLS">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>CINEMA_HALLS</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="HALL_ID" id="3C4415B3-1043-7842-28F8-CCDC17F515DF">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>CINEMA_HALLS</sourceObjSchema>
+<sourceObjName>HALL_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="HALL_NAME" id="75BD8FE9-8CF2-F745-4C57-711D5747A35E">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>CINEMA_HALLS</sourceObjSchema>
+<sourceObjName>HALL_NAME</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 BYTE</dataTypeSize>
+<ownDataTypeParameters>200 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ROW_COUNT" id="EFCDFB26-EBC6-804C-FA73-6B8A06ABC346">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>CINEMA_HALLS</sourceObjSchema>
+<sourceObjName>ROW_COUNT</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COL_COUNT" id="68E6C80C-6D99-3111-BE8D-A4547821043F">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>CINEMA_HALLS</sourceObjSchema>
+<sourceObjName>COL_COUNT</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CAPACITY" id="5D6E3B53-2E3A-758B-0396-27D985A4C471">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>CINEMA_HALLS</sourceObjSchema>
+<sourceObjName>CAPACITY</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<formulaDesc>&quot;ROW_COUNT&quot;*&quot;COL_COUNT&quot;</formulaDesc>
+<nullsAllowed>true</nullsAllowed>
+<sourceType>Derived</sourceType>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<computed>true</computed>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IS_DELETED" id="C7671E61-3478-3EC7-A49C-FA7A6F804214">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>CINEMA_HALLS</sourceObjSchema>
+<sourceObjName>IS_DELETED</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_HALL_DELETED</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4A5093AB-2255-DCB1-B257-8E7187E80824" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="CINEMA_HALLS_PK">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008379</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3C4415B3-1043-7842-28F8-CCDC17F515DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D7E04F90-A71D-E130-1B3D-5173D1877923" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="CINEMA_HALLS_HALL_NAME_UN">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008380</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="75BD8FE9-8CF2-F745-4C57-711D5747A35E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CHK_HALL_SIZE" directorySegmentName="seg_0" id="1FA50521-2D0E-23F4-8D28-4D5CB03AB51D">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>CHK_HALL_SIZE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<rule><![CDATA[ROW_COUNT BETWEEN 1 AND 26 AND COL_COUNT BETWEEN 1 AND 50]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

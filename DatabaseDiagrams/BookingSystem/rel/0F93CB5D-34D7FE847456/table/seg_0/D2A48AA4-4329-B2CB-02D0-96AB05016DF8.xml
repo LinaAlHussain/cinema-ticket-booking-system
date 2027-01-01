@@ -1,0 +1,157 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D2A48AA4-4329-B2CB-02D0-96AB05016DF8" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="USERS">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>USERS</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="USER_ID" id="329F5B08-B948-5AAD-0F6A-93FD1402412B">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>USER_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="ROLE" id="6A4E9E24-A39F-31E3-3CE5-DFE63EB4624A">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>ROLE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_USERS_ROLE</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ADMIN&apos;" description=""/>
+<valueDef value="&apos;CUSTOMER&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;CUSTOMER&apos;</defaultValue>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="EMAIL" id="4EFC28D4-D298-EF87-5C8F-F2C1091AE88C">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>EMAIL</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_USERS_EMAIL</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 BYTE</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="EMAIL = LOWER(EMAIL)"/>
+<implementationDef dbType="Oracle Database 21c" definition="EMAIL = LOWER(EMAIL)"/>
+</checkConstraint>
+<ownDataTypeParameters>200 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PASSWORD_HASH" id="B2D4A36F-76F5-A8EA-A9F6-4F0D35A834C3">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>PASSWORD_HASH</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PHONE" id="49A63703-72AF-46E3-5DC5-2405ED418E33">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>PHONE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FULLNAME" id="9831EB68-8A92-156C-C917-0CC68162A88B">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>FULLNAME</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CREATED_AT" id="36A880AA-DDE3-C9AD-B732-01C008EC5B71">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>USERS</sourceObjSchema>
+<sourceObjName>CREATED_AT</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="93D755EA-52B9-08B3-D028-0DDEBE1619C4" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="USERS_PK">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008354</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="329F5B08-B948-5AAD-0F6A-93FD1402412B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7815348A-27FE-3953-2472-D00E2FACF04D" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="USERS_EMAIL_UN">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008355</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4EFC28D4-D298-EF87-5C8F-F2C1091AE88C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

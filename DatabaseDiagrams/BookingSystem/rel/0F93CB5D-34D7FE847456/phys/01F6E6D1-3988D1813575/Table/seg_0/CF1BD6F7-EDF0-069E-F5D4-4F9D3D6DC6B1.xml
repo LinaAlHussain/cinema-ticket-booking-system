@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="BOOKING" directorySegmentName="seg_0" id="CF1BD6F7-EDF0-069E-F5D4-4F9D3D6DC6B1">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<schemaObject>C5199FB3-B601-F728-54DD-12355E2FB4BD</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>72FD82FB-B3ED-354C-CBDC-0C07B3127D4C</segment>
+<tableSpace>AF9C27ED-BE5E-B21D-C2D8-C12B7BD22B05</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="BOOKING_DATE" id="11052714-00A3-3CA4-403C-687B475EE8EF">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<defaultValue>SYSDATE</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="BOOKING_STATUS" id="3FB3B293-828F-2D28-773F-78B12B7CD076">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<defaultValue>&apos;PENDING&apos;</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="BOOKING_REF" id="8C68AFF6-3179-BB95-882D-92D6FDEDF3DE">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SHOWTIME_ID" id="9B888C01-460C-143B-4EC7-2619EF4BF531">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_ID" id="B98778D3-D922-1724-019D-AE68B237055B">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TOTAL_AMOUNT" id="BCE24C8E-D38C-634C-8024-449BBD7D3B3C">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BOOKING_ID" id="FE108627-873A-22DF-2524-556706D198BB">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_BOOKING_SHOW" id="D57EE005-016E-2B6F-F98E-26AC7A42F389">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:58 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<schemaObject>C5199FB3-B601-F728-54DD-12355E2FB4BD</schemaObject>
+<segment>87E85187-6921-E800-F154-285E27DD099A</segment>
+<tableSpace>AF9C27ED-BE5E-B21D-C2D8-C12B7BD22B05</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_BOOKING_USER" id="0A47367E-21C3-59E4-6E2B-360BEC573422">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_BOOKING_SHOWTIME" id="AC5480B0-74A5-C0E5-1CD6-41BB7B6871D9">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="BOOKING_PK" id="C971772A-3BC0-53F4-BA23-CCB0312233CE">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:05 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<schemaObject>C5199FB3-B601-F728-54DD-12355E2FB4BD</schemaObject>
+<segment>87E85187-6921-E800-F154-285E27DD099A</segment>
+<tableSpace>AF9C27ED-BE5E-B21D-C2D8-C12B7BD22B05</tableSpace>
+<indexSegment>87E85187-6921-E800-F154-285E27DD099A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_BOOKING_SHOW" id="24EFF342-C6AB-1FCC-40EA-B8995F3BB17A">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:05 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<segment>87E85187-6921-E800-F154-285E27DD099A</segment>
+<tableSpace>AF9C27ED-BE5E-B21D-C2D8-C12B7BD22B05</tableSpace>
+<existingIndex>D57EE005-016E-2B6F-F98E-26AC7A42F389</existingIndex>
+<indexSegment>87E85187-6921-E800-F154-285E27DD099A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="BOOKING_BOOKING_REF_UN" id="7F49F1CD-8C4F-3B31-EC09-21EE047ADC3B">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:05 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<schemaObject>C5199FB3-B601-F728-54DD-12355E2FB4BD</schemaObject>
+<segment>87E85187-6921-E800-F154-285E27DD099A</segment>
+<tableSpace>AF9C27ED-BE5E-B21D-C2D8-C12B7BD22B05</tableSpace>
+<indexSegment>87E85187-6921-E800-F154-285E27DD099A</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

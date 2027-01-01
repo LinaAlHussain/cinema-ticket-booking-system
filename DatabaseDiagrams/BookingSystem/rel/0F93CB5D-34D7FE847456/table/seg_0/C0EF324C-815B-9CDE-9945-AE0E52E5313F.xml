@@ -1,0 +1,154 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C0EF324C-815B-9CDE-9945-AE0E52E5313F" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="SHOWTIME">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SHOWTIME</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SHOWTIME_ID" id="A4017A9D-8E6D-D560-B0FA-BFD5DF231DF4">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SHOWTIME</sourceObjSchema>
+<sourceObjName>SHOWTIME_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="MOVIE_ID" id="2AD23A44-4BD6-3B1B-3E7D-3E396488C0B8">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SHOWTIME</sourceObjSchema>
+<sourceObjName>MOVIE_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D6A5FEB0-5999-3746-284A-9A40FF185967" referredColumn="9C724206-A4CA-FB4F-1876-D082F11F293C"/>
+</associations>
+</Column>
+<Column name="HALL_ID" id="AFA37117-A8FC-F483-F3E0-11001F5B498D">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SHOWTIME</sourceObjSchema>
+<sourceObjName>HALL_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9D530E1E-B939-BA00-C602-0F6E8BD8678E" referredColumn="3C4415B3-1043-7842-28F8-CCDC17F515DF"/>
+</associations>
+</Column>
+<Column name="TICKET_PRICE" id="5223A8DA-09F3-42B4-9DC0-2D55E2B9F6E3">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SHOWTIME</sourceObjSchema>
+<sourceObjName>TICKET_PRICE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_SHOWTIME_PRICE</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="TICKET_PRICE &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="TICKET_PRICE &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="START_DATETIME" id="B92BC2A3-784B-7EBD-0320-76E29AD35783">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SHOWTIME</sourceObjSchema>
+<sourceObjName>START_DATETIME</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SHOWTIME_STATUS" id="D3540E6A-4B4F-CD1A-57E4-B95115F3EEDA">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SHOWTIME</sourceObjSchema>
+<sourceObjName>SHOWTIME_STATUS</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_SHOWTIME_STATUS</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ACTIVE&apos;" description=""/>
+<valueDef value="&apos;CANCELLED&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;ACTIVE&apos;</defaultValue>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B34D96A7-AF4C-1544-F898-A201EA9F0F0C" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="SHOWTIME_PK">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008397</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A4017A9D-8E6D-D560-B0FA-BFD5DF231DF4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E54B69A5-A553-670B-A184-B8DE0B93D55B" name="FK_SHOWTIME_HALL">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AFA37117-A8FC-F483-F3E0-11001F5B498D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="44DF5FF0-1A28-1ACE-E3FD-D61B11F27819" name="FK_SHOWTIME_MOVIE">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2AD23A44-4BD6-3B1B-3E7D-3E396488C0B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
