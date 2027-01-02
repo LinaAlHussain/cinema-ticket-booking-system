@@ -1,0 +1,215 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="514E44A8-37A5-D089-6A79-E9C0CD7C5F03" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="MOVIE">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>MOVIE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="MOVIE_ID" id="9C724206-A4CA-FB4F-1876-D082F11F293C">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>MOVIE_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="TITLE" id="8FF83A1E-6D03-3F9D-70CC-9AC5DAA3C534">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>TITLE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 BYTE</dataTypeSize>
+<ownDataTypeParameters>200 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GENRE" id="7D08C7C7-01E0-2B47-38D6-6C312A7DD28D">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>GENRE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPTION" id="FD962494-8CCA-2EAB-D00A-D3B2FC04C335">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>DESCRIPTION</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2000 BYTE</dataTypeSize>
+<ownDataTypeParameters>2000 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DURATION_MINUTES" id="FB1DE4DC-44EC-ECCA-822B-1835E9E2ABDD">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>DURATION_MINUTES</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_MOVIE_DURATION</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="DURATION_MINUTES &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="DURATION_MINUTES &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,4,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RELEASE_DATE" id="CF8DD788-C21D-AE38-7475-B519B4692D7B">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>RELEASE_DATE</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AGE_RATING" id="CE2B07E8-2C1C-FAC6-2419-1A085D32687A">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>AGE_RATING</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="POSTER" id="9C7F3E05-757A-3F09-65BF-4EE2EE6FCA44">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>POSTER</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 BYTE</dataTypeSize>
+<ownDataTypeParameters>500 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MOVIE_STATUS" id="3D877F83-8F21-D0CF-C999-484373805869">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>MOVIE_STATUS</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_MOVIE_STATUS</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;CURRENTLY_SHOWING&apos;" description=""/>
+<valueDef value="&apos;ENDED&apos;" description=""/>
+<valueDef value="&apos;UPCOMING&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;CURRENTLY_SHOWING&apos;</defaultValue>
+<ownDataTypeParameters>30 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IS_FEATURED" id="D4014E5B-1979-DF65-33E0-3F97E56AF346">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>IS_FEATURED</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_MOVIE_FEATURED</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IS_DELETED" id="C00842D3-F25F-D9F5-CBFA-814D1F1339A3">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>MOVIE</sourceObjSchema>
+<sourceObjName>IS_DELETED</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_MOVIE_DELETED</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<listOfValues>
+<valueDef value="0" description=""/>
+<valueDef value="1" description=""/>
+</listOfValues>
+<defaultValue>0</defaultValue>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BBBF4DF9-19F0-BC0F-4DA1-4A597BFD887F" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="MOVIE_PK">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008371</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9C724206-A4CA-FB4F-1876-D082F11F293C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

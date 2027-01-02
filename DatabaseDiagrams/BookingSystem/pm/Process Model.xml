@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="D88A3CDA-90E7-2EF4-A0C1-89E6FC27D343">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:04 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

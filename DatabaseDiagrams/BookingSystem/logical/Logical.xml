@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="58D68D63-4DB9-BA93-97BC-D96538DD4658" mainViewID="CC42BA73-9EBD-65E5-4110-D4D829D31B7B">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

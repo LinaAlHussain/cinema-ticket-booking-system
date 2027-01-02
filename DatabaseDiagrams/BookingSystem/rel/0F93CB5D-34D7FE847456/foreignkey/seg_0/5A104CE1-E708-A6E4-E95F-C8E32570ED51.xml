@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="5A104CE1-E708-A6E4-E95F-C8E32570ED51" containerWithKeyObject="CF1BD6F7-EDF0-069E-F5D4-4F9D3D6DC6B1" localFKIndex="AC5480B0-74A5-C0E5-1CD6-41BB7B6871D9" name="FK_BOOKING_SHOWTIME">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>FK_BOOKING_SHOWTIME</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<referredTableLongName>BOOKINGSYSTEM.SHOWTIME</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C0EF324C-815B-9CDE-9945-AE0E52E5313F</referredTableID>
+<keyObject>B34D96A7-AF4C-1544-F898-A201EA9F0F0C</keyObject>
+<referredKeyID>B34D96A7-AF4C-1544-F898-A201EA9F0F0C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>SHOWTIME_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

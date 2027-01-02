@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0D998152-9C1D-EA61-31B8-BF4982055418" containerWithKeyObject="DA4D11FE-3827-D7B4-5D4A-AAA34709F282" localFKIndex="C8952E0E-B13C-2024-F3E8-EB87680AAAE0" name="FK_SEAT_HALL">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>FK_SEAT_HALL</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<referredTableLongName>BOOKINGSYSTEM.CINEMA_HALLS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E3A03A64-D4F4-5E43-52C2-0FF3D5ADD84C</referredTableID>
+<keyObject>4A5093AB-2255-DCB1-B257-8E7187E80824</keyObject>
+<referredKeyID>4A5093AB-2255-DCB1-B257-8E7187E80824</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>HALL_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

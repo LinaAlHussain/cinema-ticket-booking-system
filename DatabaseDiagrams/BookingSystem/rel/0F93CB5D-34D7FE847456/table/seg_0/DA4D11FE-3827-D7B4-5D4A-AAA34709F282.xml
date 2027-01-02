@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="DA4D11FE-3827-D7B4-5D4A-AAA34709F282" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="SEAT">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SEAT</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SEAT_ID" id="6D0F3E3B-95B7-7BC4-E385-B6CC98ACB35B">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SEAT</sourceObjSchema>
+<sourceObjName>SEAT_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="HALL_ID" id="CBD59345-ADFC-A4A7-478E-AA5CAB992BB7">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SEAT</sourceObjSchema>
+<sourceObjName>HALL_ID</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0D998152-9C1D-EA61-31B8-BF4982055418" referredColumn="3C4415B3-1043-7842-28F8-CCDC17F515DF"/>
+</associations>
+</Column>
+<Column name="ROW_LABEL" id="D3C49AFF-6CA8-C63A-9044-2A55F5FBAEB2">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SEAT</sourceObjSchema>
+<sourceObjName>ROW_LABEL</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>2 BYTE</dataTypeSize>
+<ownDataTypeParameters>2 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SEAT_NUMBER" id="5D1D9F59-7CDF-9DED-53B1-2FDFE6590104">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>SEAT</sourceObjSchema>
+<sourceObjName>SEAT_NUMBER</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:54:54 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<constraintName>CHK_SEAT_NUMBER</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="SEAT_NUMBER &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="SEAT_NUMBER &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,3,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7ACD102E-43BE-4A99-6334-5D4522679ED5" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="SEAT_PK">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008386</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6D0F3E3B-95B7-7BC4-E385-B6CC98ACB35B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A568F296-D5EA-DB1E-8FE0-4C96B9A3D7DC" name="UQ_SEAT_HALL_POS">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>UQ_SEAT_HALL_POS</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:05 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CBD59345-ADFC-A4A7-478E-AA5CAB992BB7"/>
+<colUsage columnID="D3C49AFF-6CA8-C63A-9044-2A55F5FBAEB2"/>
+<colUsage columnID="5D1D9F59-7CDF-9DED-53B1-2FDFE6590104"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8C05916F-B8B6-C438-D73D-9FB76E791457" schemaObject="C5199FB3-B601-F728-54DD-12355E2FB4BD" name="UQ_SEAT_HALL_POS">
+<sourceConnName>BookingSystem</sourceConnName>
+<sourceObjSchema>BOOKINGSYSTEM</sourceObjSchema>
+<sourceObjName>UQ_SEAT_HALL_POS</sourceObjName>
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:03 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CBD59345-ADFC-A4A7-478E-AA5CAB992BB7"/>
+<colUsage columnID="D3C49AFF-6CA8-C63A-9044-2A55F5FBAEB2"/>
+<colUsage columnID="5D1D9F59-7CDF-9DED-53B1-2FDFE6590104"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C8952E0E-B13C-2024-F3E8-EB87680AAAE0" name="FK_SEAT_HALL">
+<createdBy>lenovo</createdBy>
+<createdTime>2027-01-01 15:55:07 UTC</createdTime>
+<ownerDesignName>BookingSystem</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CBD59345-ADFC-A4A7-478E-AA5CAB992BB7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
